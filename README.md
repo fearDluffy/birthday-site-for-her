@@ -5,6 +5,13 @@ This project is designed with a clean UI, smooth interactions, and customizable 
 
 ---
 
+## 🌐 Live Demo
+
+🚀 The project is live and can be viewed here:  
+👉 https://birthday-site-for-her-git-vercel-re-325d62-feardluffys-projects.vercel.app/
+
+---
+
 ## ✨ Features
 
 - 🎂 Personalized birthday greeting
